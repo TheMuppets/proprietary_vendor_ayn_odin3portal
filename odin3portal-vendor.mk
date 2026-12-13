@@ -76,7 +76,8 @@ PRODUCT_COPY_FILES += \
     vendor/ayn/odin3portal/proprietary/vendor/firmware/adspua.jsn:$(TARGET_COPY_OUT_VENDOR)/firmware/adspua.jsn \
     vendor/ayn/odin3portal/proprietary/vendor/firmware/adspuo.jsn:$(TARGET_COPY_OUT_VENDOR)/firmware/adspuo.jsn \
     vendor/ayn/odin3portal/proprietary/vendor/firmware/aw883xx_acf.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw883xx_acf.bin \
-    vendor/ayn/odin3portal/proprietary/vendor/firmware/mcuapp_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mcuapp_firmware.bin
+    vendor/ayn/odin3portal/proprietary/vendor/firmware/mcuapp_firmware.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/mcuapp_firmware.bin \
+    vendor/ayn/odin3portal/proprietary/vendor/firmware/peach/bdwlan.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/peach/bdwlan.elf
 
 PRODUCT_COPY_FILES += \
     vendor/ayn/odin3portal/proprietary/vendor/firmware/mcuapp_firmware.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/mcuapp_firmware.txt
